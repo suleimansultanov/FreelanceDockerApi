@@ -1,0 +1,75 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.pkl.gz
+*.egg
+*.egg-info/
+.eggs/
+
+# Virtual environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# FastAPI / Uvicorn logs
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage and test
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+.pytest_cache/
+.pybuilder/
+.pybuilder/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+
+# MyPy / Pyright
+.mypy_cache/
+.pyright/
+
+# Pydantic cache
+pydantic_cache/
+
+# Database files
+*.db
+*.sqlite3
+
+# Local env vars
+.env.local
+.env.production
+.env.development
